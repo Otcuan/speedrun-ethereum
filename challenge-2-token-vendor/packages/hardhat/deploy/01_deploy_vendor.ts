@@ -24,7 +24,7 @@ export default deployScript(
      * - Điền địa chỉ ví MetaMask bạn dùng trên frontend (Sepolia) để ví đó làm owner của Vendor
      *   và gọi được withdraw(). Để "" thì owner là ví deployer.
      */
-    const FRONTEND_ADDRESS = "";
+    const FRONTEND_ADDRESS = "0x22F4CCCEF6E6a9218CF6cA8DA7EA3388620bd046";
 
     /**
      * Mode switch:

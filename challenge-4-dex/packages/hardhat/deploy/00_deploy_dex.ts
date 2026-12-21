@@ -20,7 +20,7 @@ import { artifacts, deployScript } from "../rocketh/deploy.js";
  * - Deploy Sepolia: điền địa chỉ MetaMask của bạn (để "" thì bỏ qua bước tặng token).
  */
 const LOCAL_FRONTEND_ADDRESS = "0x70997970C51812dc3A010C7d01b50e0d17dc79C8";
-const LIVE_FRONTEND_ADDRESS: string = "";
+const LIVE_FRONTEND_ADDRESS: string = "0x22F4CCCEF6E6a9218CF6cA8DA7EA3388620bd046";
 
 export default deployScript(
   async ({ deploy, execute, read, namedAccounts, name }) => {

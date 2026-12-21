@@ -5,9 +5,9 @@
 import { GenericContractsDeclaration } from "~~/utils/scaffold-eth/contract";
 
 const deployedContracts = {
-  31337: {
+  11155111: {
     Balloons: {
-      address: "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+      address: "0x6f00095174f7ae4fdef7da3302bb4a022ef3e303",
       abi: [
         {
           inputs: [],
@@ -334,10 +334,10 @@ const deployedContracts = {
         transfer: "npm/@openzeppelin/contracts@5.7.0/token/ERC20/ERC20.sol",
         transferFrom: "npm/@openzeppelin/contracts@5.7.0/token/ERC20/ERC20.sol",
       },
-      deployedOnBlock: 1,
+      deployedOnBlock: 12383021,
     },
     DEX: {
-      address: "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+      address: "0x40f6a95a8de939ff0c4d8560a8bde68e4e61cb4c",
       abi: [
         {
           inputs: [
@@ -729,7 +729,7 @@ const deployedContracts = {
         },
       ],
       inheritedFunctions: {},
-      deployedOnBlock: 2,
+      deployedOnBlock: 12383022,
     },
   },
 } as const;

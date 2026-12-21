@@ -5,7 +5,7 @@ import { artifacts, deployScript } from "../rocketh/deploy.js";
  * Ví này sẽ là owner của RiggedRoll để gọi được withdraw().
  * Để trống ("") thì owner vẫn là ví deployer.
  */
-const FRONTEND_ADDRESS: string = "";
+const FRONTEND_ADDRESS: string = "0x22F4CCCEF6E6a9218CF6cA8DA7EA3388620bd046";
 
 export default deployScript(
   async env => {

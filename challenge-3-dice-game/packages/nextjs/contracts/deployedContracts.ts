@@ -5,9 +5,9 @@
 import { GenericContractsDeclaration } from "~~/utils/scaffold-eth/contract";
 
 const deployedContracts = {
-  31337: {
+  11155111: {
     DiceGame: {
-      address: "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+      address: "0xd4484420850ccd957a241e6a2e26baf925dd744d",
       abi: [
         {
           inputs: [],
@@ -102,10 +102,10 @@ const deployedContracts = {
         },
       ],
       inheritedFunctions: {},
-      deployedOnBlock: 6,
+      deployedOnBlock: 12382962,
     },
     RiggedRoll: {
-      address: "0x9fe46736679d2d9a65f0992f2272de9f3c7fa6e0",
+      address: "0x2feb60c2606bc9e16909f5bbb6a2b4dcdd3428a3",
       abi: [
         {
           inputs: [
@@ -312,7 +312,7 @@ const deployedContracts = {
         renounceOwnership: "npm/@openzeppelin/contracts@5.7.0/access/Ownable.sol",
         transferOwnership: "npm/@openzeppelin/contracts@5.7.0/access/Ownable.sol",
       },
-      deployedOnBlock: 8,
+      deployedOnBlock: 12382964,
     },
   },
 } as const;

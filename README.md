@@ -17,16 +17,16 @@ Code Solidity có chú thích tiếng Việt giải thích từng bước. Kết
 
 ## Kết quả nộp bài
 
-Điền sau khi deploy (xem hướng dẫn bên dưới):
+Cả 6 challenge đã được SpeedRunEthereum chấm **Accepted** ([trang cá nhân](https://speedrunethereum.com/builders/0x22F4CCCEF6E6a9218CF6cA8DA7EA3388620bd046)). Hợp đồng deploy trên Sepolia và đã verify mã nguồn trên Etherscan.
 
 | # | Link frontend (Vercel) | Hợp đồng trên Sepolia Etherscan | Trạng thái SRE |
 |---|---|---|---|
-| 0 | | | |
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
-| 5 | | | |
+| 0 | [sre-ch0-tokenization.vercel.app](https://sre-ch0-tokenization.vercel.app) | [YourCollectible](https://sepolia.etherscan.io/address/0x6727087afdae45705bca3ec8684134bc23575fac) | ✅ Accepted |
+| 1 | [sre-ch1-crowdfunding.vercel.app](https://sre-ch1-crowdfunding.vercel.app) | [CrowdFund](https://sepolia.etherscan.io/address/0x5b73315e4f9fc523023e3bd2a7df9ed4df36a2b9) | ✅ Accepted |
+| 2 | [sre-ch2-token-vendor.vercel.app](https://sre-ch2-token-vendor.vercel.app) | [Vendor](https://sepolia.etherscan.io/address/0xe148efa3a0038a30622cd4c1d1416fbfb32d751b) | ✅ Accepted |
+| 3 | [sre-ch3-dice-game.vercel.app](https://sre-ch3-dice-game.vercel.app) | [RiggedRoll](https://sepolia.etherscan.io/address/0x2feb60c2606bc9e16909f5bbb6a2b4dcdd3428a3) | ✅ Accepted |
+| 4 | [sre-ch4-dex.vercel.app](https://sre-ch4-dex.vercel.app) | [DEX](https://sepolia.etherscan.io/address/0x40f6a95a8de939ff0c4d8560a8bde68e4e61cb4c) | ✅ Accepted |
+| 5 | [sre-ch5-oracles.vercel.app](https://sre-ch5-oracles.vercel.app) | [OptimisticOracle](https://sepolia.etherscan.io/address/0xb24cc1a05e822bbdc3fb8312c8feb9b03745e017) | ✅ Accepted |
 
 ## Yêu cầu môi trường
 
